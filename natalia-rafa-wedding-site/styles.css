@@ -1,0 +1,125 @@
+
+:root {
+  --bg: #ffffff;
+  --fg: #0a0a0a;
+  --muted: #6b6b6b;
+  --card: #f7f7f7;
+  --line: #eaeaea;
+}
+
+:root.dark {
+  --bg: #0a0a0a;
+  --fg: #ffffff;
+  --muted: #b3b3b3;
+  --card: #141414;
+  --line: #1f1f1f;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: Manrope, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+em { font-style: italic; }
+
+/* Nav */
+.nav {
+  position: sticky; top: 0; z-index: 20;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 24px; border-bottom: 1px solid var(--line);
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
+  backdrop-filter: blur(6px);
+}
+.brand {
+  font-family: "Playfair Display", serif;
+  font-size: 20px; letter-spacing: 1px;
+}
+.brand span { opacity: .6; }
+.nav nav { display: flex; gap: 14px; align-items: center; }
+.nav a { color: var(--fg); text-decoration: none; opacity: .85; font-size: 14px; }
+.nav a:hover { opacity: 1; }
+.icon-btn { background: transparent; border: 1px solid var(--line); color: var(--fg); padding: 6px 10px; border-radius: 999px; cursor: pointer; }
+
+/* Hero */
+.hero {
+  border-bottom: 1px solid var(--line);
+  background: linear-gradient(180deg, var(--bg), color-mix(in srgb, var(--bg) 92%, var(--fg) 8%));
+}
+.hero-inner {
+  max-width: 1000px; margin: 0 auto; padding: 72px 24px 48px;
+  text-align: center;
+}
+.headline {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(42px, 7vw, 88px);
+  font-weight: 700;
+  letter-spacing: .5px;
+}
+.tagline { margin: 8px 0 4px; opacity: .8; }
+.meta { opacity: .7; font-size: 14px; }
+.meta .dot { margin: 0 8px; opacity: .5; }
+
+.countdown {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px; max-width: 560px; margin: 24px auto 0;
+}
+.cd { border: 1px solid var(--line); padding: 16px; border-radius: 14px; }
+.cd div { font-size: 26px; font-weight: 600; }
+.cd span { opacity: .7; font-size: 12px; }
+
+.cta-row { margin-top: 18px; display: flex; gap: 10px; justify-content: center; }
+
+/* Buttons & Cards */
+.btn {
+  background: var(--fg); color: var(--bg);
+  padding: 10px 16px; border-radius: 999px; border: 1px solid var(--fg);
+  text-decoration: none; display: inline-block; font-weight: 600; font-size: 14px;
+}
+.btn:hover { opacity: .9; }
+.btn-outline { background: transparent; color: var(--fg); border: 1px solid var(--fg); }
+.btn-ghost { background: transparent; color: var(--fg); border: 1px dashed var(--line); }
+
+.container { max-width: 1000px; margin: 0 auto; padding: 40px 24px; }
+
+.section { padding: 40px 0; border-bottom: 1px solid var(--line); }
+.section h2 { font-family: "Playfair Display", serif; font-size: 32px; margin: 0 0 14px; }
+.lead { font-size: 18px; opacity: .9; }
+
+.card-grid.two { display: grid; grid-template-columns: 1fr; gap: 16px; }
+.card-grid.three { display: grid; grid-template-columns: 1fr; gap: 16px; }
+@media (min-width: 720px) {
+  .card-grid.two { grid-template-columns: 1fr 1fr; }
+  .card-grid.three { grid-template-columns: repeat(3, 1fr); }
+}
+
+.card {
+  border: 1px solid var(--line); border-radius: 16px; padding: 18px;
+  background: var(--card);
+}
+.center { text-align: center; }
+.row { display: flex; align-items: center; gap: 10px; }
+.row.between { justify-content: space-between; }
+.row.center { justify-content: center; }
+.row.gap { gap: 12px; }
+.list { margin: 8px 0 0 18px; }
+.list li { margin: 6px 0; }
+
+.tile {
+  border: 1px solid var(--line); border-radius: 16px; padding: 16px; text-decoration: none; color: var(--fg);
+  background: var(--card);
+}
+.tile:hover { outline: 1px solid var(--fg); }
+.tile-title { font-weight: 600; }
+.tile-sub { font-size: 13px; opacity: .7; margin-top: 4px; }
+
+.muted { opacity: .75; font-size: 14px; }
+.note { opacity: .8; font-size: 13px; margin-top: 8px; }
+
+.faq { border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; background: var(--card); margin: 10px 0; }
+
+.footer { text-align: center; padding: 38px 24px; font-size: 13px; opacity: .7; }

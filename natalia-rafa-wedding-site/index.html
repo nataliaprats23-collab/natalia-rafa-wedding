@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Natalia & Rafa — June 20, 2026</title>
+  <meta name="description" content="Wedding of Natalia & Rafa in Aguada, Puerto Rico — Hacienda Karina — June 20, 2026">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;600&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="brand">Natalia <span>&</span> Rafa</div>
+    <nav>
+      <a href="#schedule" data-i18n="schedule">Schedule</a>
+      <a href="#travel" data-i18n="travel">Travel</a>
+      <a href="#things" data-i18n="thingsToDo">Things to Do</a>
+      <a href="#registry" data-i18n="registry">Registry</a>
+      <a href="#rsvp" class="btn btn-outline" data-i18n="rsvp">RSVP</a>
+      <button id="langToggle" class="icon-btn" title="Language">ES</button>
+      <button id="themeToggle" class="icon-btn" title="Theme">○</button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <h1 class="headline"><em>Natalia</em> & <em>Rafa</em></h1>
+      <p class="tagline" data-i18n="tagline">We’re getting married in Aguada!</p>
+      <p class="meta"><span class="meta-item">June 20, 2026</span><span class="dot">·</span><span class="meta-item">Aguada, Puerto Rico</span></p>
+      <div class="countdown" role="timer" aria-live="polite">
+        <div class="cd"><div id="cd-days">--</div><span data-i18n="days">days</span></div>
+        <div class="cd"><div id="cd-hours">--</div><span data-i18n="hours">hours</span></div>
+        <div class="cd"><div id="cd-minutes">--</div><span data-i18n="minutes">minutes</span></div>
+        <div class="cd"><div id="cd-seconds">--</div><span data-i18n="seconds">seconds</span></div>
+      </div>
+      <div class="cta-row">
+        <a href="#rsvp" class="btn" data-i18n="rsvp">RSVP</a>
+        <a href="#schedule" class="btn btn-outline" data-i18n="schedule">Schedule</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <section id="story" class="section">
+      <h2 data-i18n="ourStory">Our Story</h2>
+      <p class="lead" data-i18n="storyBody">
+        Our story began in Puerto Rico eight years ago. In Old San Juan, where we shared our first kiss, Rafa proposed.
+        We can’t wait to celebrate this next chapter with you in Aguada.
+      </p>
+    </section>
+
+    <section id="schedule" class="section">
+      <h2 data-i18n="schedule">Schedule</h2>
+
+      <div class="card-grid two">
+        <article class="card">
+          <h3><span data-i18n="ceremony">Ceremony</span> — Hacienda Karina</h3>
+          <p class="muted">Saturday, June 20, 2026 · 4:00 PM</p>
+          <p class="muted">Hacienda Karina, Aguada, PR</p>
+          <div class="row">
+            <a class="btn btn-outline" href="https://maps.google.com/?q=Hacienda+Karina+Aguada+PR" target="_blank" rel="noreferrer">Open Maps</a>
+            <button class="btn btn-ghost" id="addCeremony">Add to Calendar</button>
+          </div>
+          <p class="note"><span data-i18n="attire">Attire: Semi‑formal, tropical chic</span> · <span data-i18n="languageNote">Bilingual ceremony (English/Spanish)</span></p>
+        </article>
+
+        <article class="card">
+          <h3><span data-i18n="reception">Reception</span> — Hacienda Karina</h3>
+          <p class="muted">7:00 PM – 12:00 AM</p>
+          <p class="muted">Hacienda Karina, Aguada, PR</p>
+          <div class="row">
+            <a class="btn btn-outline" href="https://maps.google.com/?q=Hacienda+Karina+Aguada+PR" target="_blank" rel="noreferrer">Open Maps</a>
+            <button class="btn btn-ghost" id="addReception">Add to Calendar</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="travel" class="section">
+      <h2 data-i18n="travel">Travel & Lodging</h2>
+      <div class="card-grid two">
+        <article class="card">
+          <h3>Hotels</h3>
+          <ul class="list">
+            <li><a href="https://www.hotelaguada.com" target="_blank" rel="noreferrer">Local stays near Aguada</a></li>
+            <li><a href="https://discoverpuertorico.com" target="_blank" rel="noreferrer">Discover Puerto Rico: Aguada</a></li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Getting Around</h3>
+          <ul class="list">
+            <li>Fly into SJU (San Juan) or BQN (Aguadilla).</li>
+            <li>Car rentals are common for Aguada; rideshare limited.</li>
+            <li>June evenings are warm—semi-formal attire suggested.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="things" class="section">
+      <h2 data-i18n="thingsToDo">Things to Do</h2>
+      <div class="card-grid three">
+        <a class="tile" href="https://discoverpuertorico.com" target="_blank" rel="noreferrer">
+          <div class="tile-title">Crash Boat Beach</div>
+          <div class="tile-sub">Aguadilla</div>
+        </a>
+        <a class="tile" href="https://discoverpuertorico.com" target="_blank" rel="noreferrer">
+          <div class="tile-title">Guajataca Tunnel</div>
+          <div class="tile-sub">Isabela/Quebradillas</div>
+        </a>
+        <a class="tile" href="https://discoverpuertorico.com" target="_blank" rel="noreferrer">
+          <div class="tile-title">Rincón Sunset</div>
+          <div class="tile-sub">Nearby</div>
+        </a>
+      </div>
+    </section>
+
+    <section id="registry" class="section">
+      <h2 data-i18n="registry">Registry</h2>
+      <div class="card-grid three">
+        <a class="card center" href="https://www.zola.com" target="_blank" rel="noreferrer">Zola</a>
+        <a class="card center" href="https://www.amazon.com/wedding/registry" target="_blank" rel="noreferrer">Amazon</a>
+        <a class="card center" href="https://www.crateandbarrel.com/gift-registry/" target="_blank" rel="noreferrer">Crate & Barrel</a>
+      </div>
+    </section>
+
+    <section id="faq" class="section">
+      <h2 data-i18n="faq">FAQ</h2>
+      <details class="faq"><summary>Is there a dress code? / ¿Código de vestimenta?</summary><p data-i18n="attire">Attire: Semi‑formal, tropical chic</p></details>
+      <details class="faq"><summary>Are kids welcome? / ¿Niños bienvenidos?</summary><p>Yes! Please include them in your RSVP headcount. / ¡Sí! Inclúyanlos en el conteo del RSVP.</p></details>
+      <details class="faq"><summary>Can I bring a plus one? / ¿Puedo llevar acompañante?</summary><p>Please check your invitation details. / Por favor revisa los detalles de tu invitación.</p></details>
+    </section>
+
+    <section id="rsvp" class="section">
+      <h2 data-i18n="rsvp">RSVP</h2>
+      <div class="card row between">
+        <div>
+          <div class="strong"><span data-i18n="pleaseRSVP">Please RSVP by</span> <span id="rsvp-deadline">—</span></div>
+          <p class="muted" data-i18n="rsvpNote">It takes less than a minute.</p>
+        </div>
+        <div class="row gap">
+          <a class="btn" href="https://forms.gle/your-rsvp-form" target="_blank" rel="noreferrer" data-i18n="rsvp">RSVP</a>
+          <button class="btn btn-outline" id="copyRSVP">Copy Link</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2 data-i18n="contact">Contact</h2>
+      <div class="card-grid two">
+        <a class="card row center" href="mailto:natalia.rafa.wedding@example.com">natalia.rafa.wedding@example.com</a>
+        <a class="card row center" href="tel:+16175550199">+1 (617) 555‑0199</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Designed in black & white for Natalia & Rafa · Bilingual · Mobile‑first</p>
+  </footer>
+
+  <script>
+    window.WEDDING_ISO = "2026-06-20T16:00:00-04:00";
+    window.RSVP_LINK = "https://forms.gle/your-rsvp-form";
+    window.VENUE_NAME = "Hacienda Karina";
+    window.VENUE_ADDR = "Hacienda Karina, Aguada, PR";
+  </script>
+  <script src="app.js"></script>
+</body>
+</html>
